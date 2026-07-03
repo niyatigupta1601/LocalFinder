@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalFinder</title>
+     
+
+</head>
+<body>
+    <section>
+<div id="loginpg">
+    <h3>Login</h3>
+  <label for="username">Username:</label><br>
+  <input type="text" id="username" name="username"><br>
+  <label for="pwd">Password:</label><br>
+  <input type="password" id="pwd" name="pwd"><br><br>
+  <button  id="login">Login</button>
+  <p id="errorMsg"></p>
+</div>
+</section>
+   
+   <section id="home">
+      <h1>LocalFinder</h1>
+    <nav id="navbar" >
+        <button id="homex">Home</button>
+        <button id="categories">categories</button>
+        <button id="about">About</button>
+        <button id="contacts">contacts</button>
+        <button id="listing">Add Listing</button>
+         <br>
+         <br>
+  
+</nav>
+    </section>
+
+<div id="searchpt">
+      <h2>Find the Best Businesses
+near You</h2>
+<input type="search" id="bname"  placeholder="search..">
+<button id="searchbtn">search</button>
+    </div>
+
+
+<section>
+    <div id="categoriesBtn">
+          <button id="tutor">Tutor</button>
+        <button id="anc">Arts and Crafts</button>
+        <button id="homecooking">Home cooking</button>
+        <br>
+        <br>
+        <br>
+    </div>
+</section>
+
+
+<section id="listingpg" >
+    
+    <div >
+    <h2>Add listing </h2>
+    <h3>Add the advertisement</h3>
+    <input type="file" id="imgInput" accept="image/*"><br>
+    <br><br>
+     <label id="Name">Name</label>
+    <input type="text" id="name" >
+     <br><br><br>
+    <select id="category">
+        <option value="tutor">Tutor</option>
+        <option value="anc">Arts and Crafts</option>
+        <option value="homecooking">Homecooking</option>
+    </select>
+    <br><br><br>
+    <label id="descrip">Description</label>
+    <input type="text" id="discrip" style="width: 250px; height:30px ;">
+     <br><br><br>
+    <label id="contact">Contact</label>
+    <input type="text" id="contact">
+    <br><br>
+    <button id=addbtnlist v-on:onClick.once =Addlisting() >Add</button> 
+    <br><br>
+    </div>
+</section>
+
+<div id="tutorcontainer"> 
+</div>
+<div id="anccontainer"> 
+    
+</div>
+<div id="homecookingcontainer">
+    
+</div>
+
+
+
+     <script src="script.js"></script>
+
+
+</body>
+</html>
